@@ -55,3 +55,11 @@ Play Console 审核主要看三件事，切忌用一两句话敷衍：
 ---
 
 **License**: MIT
+
+---
+
+## 免费下载 PDF 速查手册
+
+- [2026 Google Play 14 天封闭测试与防关联手册 PDF（直接下载）](./2026-google-play-closed-testing-guide.pdf)
+- [Google Play 上架辅助与封闭测试说明（在线版）](https://niudev.com/google-play/)
+
